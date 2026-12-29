@@ -1,0 +1,31 @@
+! Title: Japanese sites blocklist
+! Description: 掲示板、出会い、ライブ配信、買い物など、日本のサイトを止めるための個人用リスト
+! Homepage: https://github.com/ose-uk/dns-blocklist
+! Expires: 1 day
+||pairs.lv^
+||tapple.me^
+||boatrace.jp^
+||keirin.jp^
+||yay.space^
+||5ch.net^
+||5ch.io^
+||bakusai.com^
+||girlschannel.net^
+||twitcasting.tv^
+||17.live^
+||pococha.com^
+||showroom-live.com^
+||abema.tv^
+||mercari.com^
+||auctions.yahoo.co.jp^
+||paypayfleamarket.yahoo.co.jp^
+||fril.jp^
+||www.rakuten.co.jp^
+||item.rakuten.co.jp^
+||zozo.jp^
+||shopping.yahoo.co.jp^
+||yodobashi.com^
+||biccamera.com^
+||mbga.jp^
+||gree.jp^
+||search.yahoo.co.jp^
